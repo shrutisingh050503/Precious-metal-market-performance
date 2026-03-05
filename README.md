@@ -91,6 +91,9 @@ Gold leads forecasted growth, followed by Platinum and Silver.
 Insight:
 Projected growth of ~4.49% suggests moderate upward movement.
 
+Source:
+Kaggle
+
 8. Main Forecast Trend
   Clustered comparison of projected values:
 
